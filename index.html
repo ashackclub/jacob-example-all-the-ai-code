@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flowline Swim — The Art & Science of Swimming</title>
+  <meta name="description" content="An interactive swimming website exploring all major strokes, technique, training, breathing, and benefits with advanced scroll animations." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-loader" aria-hidden="true">
+    <div class="loader-ring"></div>
+  </div>
+
+  <header class="site-header">
+    <a href="#home" class="brand">
+      <span class="brand-mark">◌</span>
+      <span>Flowline Swim</span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#strokes">Strokes</a>
+      <a href="#technique">Technique</a>
+      <a href="#training">Training</a>
+      <a href="#gear">Gear</a>
+      <a href="#benefits">Benefits</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-bg">
+        <div class="wave wave-1"></div>
+        <div class="wave wave-2"></div>
+        <div class="wave wave-3"></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="eyebrow reveal">Hydrodynamics • Technique • Performance</p>
+        <h1 class="reveal delay-1">Master swimming through movement, rhythm, and efficiency.</h1>
+        <p class="hero-copy reveal delay-2">
+          Explore how each stroke works, what makes swimmers faster, and how body position, breathing,
+          and timing shape the difference between struggling and gliding.
+        </p>
+
+        <div class="hero-actions reveal delay-3">
+          <a href="#strokes" class="btn primary">Explore the strokes</a>
+          <a href="#technique" class="btn secondary">Learn the mechanics</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal delay-2">
+        <div class="swimmer-card">
+          <div class="swimmer-icon">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="metric">
+            <strong>4</strong>
+            <span>Core strokes</span>
+          </div>
+          <div class="metric">
+            <strong>1</strong>
+            <span>Fluid objective: reduce drag</span>
+          </div>
+          <div class="metric">
+            <strong>∞</strong>
+            <span>Technique refinements</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#strokes" class="scroll-hint" aria-label="Scroll to strokes section">
+        <span></span>
+      </a>
+    </section>
+
+    <section id="strokes" class="section strokes-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">The four strokes</p>
+        <h2>How each stroke works</h2>
+        <p>Every stroke has a unique rhythm, propulsion pattern, and breathing challenge. Select one to explore.</p>
+      </div>
+
+      <div class="stroke-layout">
+        <div class="stroke-tabs reveal">
+          <button class="stroke-tab active" data-stroke="freestyle">Freestyle</button>
+          <button class="stroke-tab" data-stroke="backstroke">Backstroke</button>
+          <button class="stroke-tab" data-stroke="breaststroke">Breaststroke</button>
+          <button class="stroke-tab" data-stroke="butterfly">Butterfly</button>
+        </div>
+
+        <div class="stroke-panel reveal">
+          <div class="stroke-card active" data-stroke-panel="freestyle">
+            <h3>Freestyle</h3>
+            <p>
+              The fastest and most efficient stroke for most swimmers. Propulsion comes from alternating
+              arm recovery and a continuous flutter kick, while the body rotates slightly side to side.
+            </p>
+            <ul>
+              <li><strong>Body position:</strong> long, horizontal, and streamlined.</li>
+              <li><strong>Breathing:</strong> quick side breath during body rotation.</li>
+              <li><strong>Key goal:</strong> minimize drag while maintaining a steady stroke rate.</li>
+            </ul>
+          </div>
+
+          <div class="stroke-card" data-stroke-panel="backstroke">
+            <h3>Backstroke</h3>
+            <p>
+              Similar to freestyle but performed on the back. It keeps the face above water, making breathing
+              easier, though timing and body alignment become even more important.
+            </p>
+            <ul>
+              <li><strong>Body position:</strong> hips high, chest lifted, head still.</li>
+              <li><strong>Breathing:</strong> naturally continuous.</li>
+              <li><strong>Key goal:</strong> maintain balance and prevent the legs from sinking.</li>
+            </ul>
+          </div>
+
+          <div class="stroke-card" data-stroke-panel="breaststroke">
+            <h3>Breaststroke</h3>
+            <p>
+              A powerful but technical stroke built around a symmetrical pull, frog kick, and glide.
+              The challenge is timing: the swimmer must coordinate pull, breath, kick, and glide precisely.
+            </p>
+            <ul>
+              <li><strong>Body position:</strong> compact during pull, elongated during glide.</li>
+              <li><strong>Breathing:</strong> timed with the pull phase.</li>
+              <li><strong>Key goal:</strong> preserve glide while avoiding excessive resistance.</li>
+            </ul>
+          </div>
+
+          <div class="stroke-card" data-stroke-panel="butterfly">
+            <h3>Butterfly</h3>
+            <p>
+              The most physically demanding stroke. Both arms recover over the water together while the body
+              undulates with a dolphin kick, creating wave-like forward motion.
+            </p>
+            <ul>
+              <li><strong>Body position:</strong> wave-driven torso motion.</li>
+              <li><strong>Breathing:</strong> forward on the recovery phase.</li>
+              <li><strong>Key goal:</strong> synchronize the catch, kick, and breath.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="technique" class="section technique-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Mechanics</p>
+        <h2>What makes a swimmer efficient?</h2>
+      </div>
+
+      <div class="tech-grid">
+        <article class="tech-card reveal">
+          <h3>Body alignment</h3>
+          <p>
+            A streamlined body reduces drag. Swimmers aim to stay long and level, with minimal head movement
+            and strong core engagement.
+          </p>
+        </article>
+        <article class="tech-card reveal delay-1">
+          <h3>Catch and pull</h3>
+          <p>
+            The hand and forearm create a surface to push water backward. Good swimmers keep the elbow high
+            and apply force in a controlled path.
+          </p>
+        </article>
+        <article class="tech-card reveal delay-2">
+          <h3>Kick timing</h3>
+          <p>
+            Kicks stabilize the body and contribute propulsion. Whether flutter, dolphin, or frog kick,
+            timing determines how well energy transfers into speed.
+          </p>
+        </article>
+        <article class="tech-card reveal delay-3">
+          <h3>Breathing rhythm</h3>
+          <p>
+            Breathing should support rhythm, not break it. Efficient swimmers exhale underwater and take
+            quick, controlled breaths during the most stable point in the stroke cycle.
+          </p>
+        </article>
+      </div>
+
+      <div class="lane-diagram reveal">
+        <div class="lane-line"></div>
+        <div class="lane-text">
+          <h3>Hydrodynamics in simple terms</h3>
+          <p>
+            Swimming is a contest between propulsion and resistance. The better your line through the water,
+            the less energy you waste.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="training" class="section training-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Practice structure</p>
+        <h2>How training is typically built</h2>
+      </div>
+
+      <div class="training-timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Warm-up</h3>
+            <p>Easy swimming, drills, and mobility prepare the body and nervous system for work.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal delay-1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Technique set</h3>
+            <p>Focus on stroke quality, body position, and specific movement patterns before fatigue rises.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal delay-2">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Main set</h3>
+            <p>Intervals, pace work, sprint repeats, or endurance sets build the desired fitness adaptation.</p>
+          </div>
+        </div>
+        <div class="timeline-item reveal delay-3">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Cool-down</h3>
+            <p>Gentle swimming helps recovery and reinforces relaxed technique after harder efforts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gear" class="section gear-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Equipment</p>
+        <h2>Useful gear for swimmers</h2>
+      </div>
+
+      <div class="gear-grid">
+        <article class="gear-card reveal">
+          <h3>Goggles</h3>
+          <p>Improve visibility and comfort, especially for turns, underwater work, and open-water swimming.</p>
+        </article>
+        <article class="gear-card reveal delay-1">
+          <h3>Cap</h3>
+          <p>Reduces drag slightly, keeps hair out of the face, and helps goggles stay in place.</p>
+        </article>
+        <article class="gear-card reveal delay-2">
+          <h3>Fins, paddles, snorkels</h3>
+          <p>Training tools that isolate technique, increase feel for the water, and add resistance or support.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="benefits" class="section benefits-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Why people swim</p>
+        <h2>Benefits beyond speed</h2>
+      </div>
+
+      <div class="benefit-marquee reveal">
+        <div class="marquee-track">
+          <span>Cardiovascular fitness</span>
+          <span>Joint-friendly exercise</span>
+          <span>Full-body strength</span>
+          <span>Breath control</span>
+          <span>Endurance</span>
+          <span>Coordination</span>
+          <span>Stress relief</span>
+          <span>Cardiovascular fitness</span>
+          <span>Joint-friendly exercise</span>
+          <span>Full-body strength</span>
+          <span>Breath control</span>
+          <span>Endurance</span>
+          <span>Coordination</span>
+          <span>Stress relief</span>
+        </div>
+      </div>
+
+      <div class="quote-box reveal">
+        <p>
+          “Swimming is part technique, part timing, and part trust in the water.”
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Built for swimming enthusiasts — efficient, animated, and fully static.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
