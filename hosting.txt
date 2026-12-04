@@ -1,0 +1,2 @@
+websiteName=AC E2E Test
+projectSlug=ac-e2e-test
